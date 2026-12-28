@@ -100,12 +100,8 @@ export default function App() {
           // tab strip it sits under) reads as pinned in place at all times.
           className="folder-frame page-enter page-grain relative flex h-full flex-col overflow-hidden rounded-b-[28px] sm:rounded-tr-[28px]"
         >
-          {/* Home is a fixed, app-like screen on mobile: nothing to scroll. */}
-          <div
-            className={`relative flex-1 overflow-y-auto px-6 py-10 sm:px-14 sm:py-16 ${
-              activeTab === "home" ? "max-sm:overflow-hidden" : ""
-            }`}
-          >
+          {/* The frame stays put; this is the only thing that scrolls. */}
+          <div className="relative flex-1 overflow-y-auto overscroll-contain px-6 py-10 sm:px-14 sm:py-16">
             {renderTab(activeTab)}
           </div>
           {/* Fades scrolled content out before it reaches the tab seam at
