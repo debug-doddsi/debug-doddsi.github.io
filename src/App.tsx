@@ -98,7 +98,7 @@ export default function App() {
           // Fixed-size folder shape - it never grows/scrolls with content.
           // Only the inner div below scrolls, so the rounded frame (and the
           // tab strip it sits under) reads as pinned in place at all times.
-          className="folder-frame page-enter page-grain relative flex h-full flex-col overflow-hidden rounded-b-[28px] rounded-tr-[28px]"
+          className="folder-frame page-enter page-grain relative flex h-full flex-col overflow-hidden rounded-b-[28px] sm:rounded-tr-[28px]"
         >
           <div className="relative flex-1 overflow-y-auto px-6 py-10 sm:px-14 sm:py-16">
             {renderTab(activeTab)}
