@@ -65,7 +65,7 @@ export function PagedReveal({ items, contentClassName }: PagedRevealProps) {
       <div
         key={index}
         className={cn(
-          "order-1 w-full shrink-0 lg:order-2 lg:w-56 lg:self-center",
+          "order-1 w-full shrink-0 max-sm:order-3 lg:order-2 lg:w-56 lg:self-center",
           contentClassName,
         )}
       >

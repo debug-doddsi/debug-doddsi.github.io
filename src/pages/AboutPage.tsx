@@ -15,10 +15,12 @@ export function AboutPage() {
         subtitle="Who I am, what I do, where I've been and what I've learned along the way."
         subtitleMobileOnly
       >
-        <div className="space-y-8 max-sm:space-y-4">
+        {/* On mobile the order is story, education, work (with its note),
+            then tech stack. */}
+        <div className="space-y-8 max-sm:flex max-sm:flex-col max-sm:gap-4 max-sm:space-y-0">
           <Bio />
 
-          <GlassCard className="flex items-start gap-3 p-4">
+          <GlassCard className="flex items-start gap-3 p-4 max-sm:order-2">
             <Heart size={15} className="mt-0.5 shrink-0 text-accent" />
             <p className="font-body text-xs leading-relaxed text-neutral-300">
               Due to the nature of my work, I can't share specific details about
@@ -27,10 +29,14 @@ export function AboutPage() {
             </p>
           </GlassCard>
 
-          <Education />
-          <Experience />
+          <div className="max-sm:order-1">
+            <Education />
+          </div>
+          <div className="max-sm:order-3">
+            <Experience />
+          </div>
 
-          <GlassCard className="max-sm:p-4">
+          <GlassCard className="max-sm:order-4 max-sm:p-4">
             <h3 className="font-display text-lg text-neutral-100 mb-3">
               Tech Stack
             </h3>
