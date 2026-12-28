@@ -85,15 +85,15 @@ export function ProjectsPage({ onNavigate }: ProjectsPageProps) {
       icon={<LayoutGrid size={28} />}
       maxWidthClassName="max-w-5xl"
     >
-      <div className="mb-3 flex flex-wrap items-center justify-center gap-3">
-        <span className="font-mono text-neutral-500 text-xs uppercase tracking-widest">
+      <div className="mb-3 flex items-center justify-center gap-1.5 whitespace-nowrap sm:flex-wrap sm:gap-3 sm:whitespace-normal">
+        <span className="font-mono text-neutral-500 text-[10px] sm:text-xs uppercase tracking-widest">
           Filter by:
         </span>
         <button
           type="button"
           onClick={() => setActiveTag(null)}
           aria-pressed={activeTag === null}
-          className={`rounded-full border px-4 py-1.5 font-body text-xs font-medium transition-colors duration-150 ${
+          className={`rounded-full border px-2 py-0.5 font-mono text-[10px] font-medium sm:px-4 sm:py-1.5 sm:font-body sm:text-xs transition-colors duration-150 ${
             activeTag === null
               ? "border-accent bg-accent text-accent-ink"
               : "border-accent/30 bg-[#faf3e4]/60 text-accent hover:border-accent/70"
@@ -109,7 +109,7 @@ export function ProjectsPage({ onNavigate }: ProjectsPageProps) {
               type="button"
               onClick={() => toggleTag(tag)}
               aria-pressed={isActive}
-              className={`rounded-full border px-4 py-1.5 font-body text-xs font-medium transition-colors duration-150 ${
+              className={`rounded-full border px-2 py-0.5 font-mono text-[10px] font-medium sm:px-4 sm:py-1.5 sm:font-body sm:text-xs transition-colors duration-150 ${
                 isActive
                   ? "border-accent bg-accent text-accent-ink"
                   : "border-accent/30 bg-[#faf3e4]/60 text-accent hover:border-accent/70"

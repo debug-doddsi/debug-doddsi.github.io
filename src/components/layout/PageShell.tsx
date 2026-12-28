@@ -94,7 +94,7 @@ function Sparkle({
 }
 
 interface PageShellProps {
-  title: string;
+  title: ReactNode;
   subtitle?: string;
   icon?: ReactNode;
   children?: ReactNode;

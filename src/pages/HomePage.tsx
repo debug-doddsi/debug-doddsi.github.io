@@ -2,7 +2,14 @@ import { PageShell } from "../components/layout/PageShell";
 
 export function HomePage() {
   return (
-    <PageShell title="Hello, I'm Iona">
+    <PageShell
+      title={
+        <>
+          <span className="sm:hidden">Hello</span>
+          <span className="hidden sm:inline">Hello, I'm Iona</span>
+        </>
+      }
+    >
       <div className="space-y-1">
         <p className="font-mono text-sm text-neutral-500 leading-relaxed">
           I'm a Software Engineer & UX Designer.
