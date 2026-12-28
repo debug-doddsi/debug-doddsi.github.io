@@ -116,6 +116,16 @@ body {
   @apply text-neutral-100 antialiased;
 }
 
+/* On mobile the app shell is exactly one screen tall, so the document itself
+   never scrolls or rubber-bands; only a tab's own panel does. */
+@media (max-width: 639px) {
+  html,
+  body {
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+}
+
 /* ─── Static grain overlay ───────────────────────────────────
    A fixed, non-animated noise texture over the cream base.
    Negative z-index keeps it behind all page content (it paints on

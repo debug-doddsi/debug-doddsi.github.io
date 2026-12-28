@@ -69,7 +69,7 @@ export default function App() {
   const panelTheme = TAB_THEME[TAB_GROUP[activeTab]];
 
   return (
-    <div className="fade-in flex h-screen flex-col overflow-hidden">
+    <div className="fade-in flex h-screen flex-col max-sm:h-[100dvh] overflow-hidden">
       <FolderTabs active={TAB_GROUP[activeTab]} onNavigate={navigate} />
 
       <main className="flex-1 overflow-hidden px-4 pb-4 sm:px-8 sm:pb-8">
@@ -100,7 +100,12 @@ export default function App() {
           // tab strip it sits under) reads as pinned in place at all times.
           className="folder-frame page-enter page-grain relative flex h-full flex-col overflow-hidden rounded-b-[28px] sm:rounded-tr-[28px]"
         >
-          <div className="relative flex-1 overflow-y-auto px-6 py-10 sm:px-14 sm:py-16">
+          {/* Home is a fixed, app-like screen on mobile: nothing to scroll. */}
+          <div
+            className={`relative flex-1 overflow-y-auto px-6 py-10 sm:px-14 sm:py-16 ${
+              activeTab === "home" ? "max-sm:overflow-hidden" : ""
+            }`}
+          >
             {renderTab(activeTab)}
           </div>
           {/* Fades scrolled content out before it reaches the tab seam at
