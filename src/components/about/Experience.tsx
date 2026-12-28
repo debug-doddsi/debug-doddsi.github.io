@@ -102,6 +102,7 @@ export function Experience() {
   return (
     <ProfessionalTimeline
       items={TIMELINE_ITEMS}
+      itemGapClassName="gap-8 max-sm:gap-4"
       defaultExpandedIds={[TIMELINE_ITEMS[0].id]}
     />
   );

@@ -10,7 +10,7 @@ export function AboutPage() {
   return (
     <div className="relative">
       <PageShell title="About" centreTitle>
-        <div className="space-y-8">
+        <div className="space-y-8 max-sm:space-y-4">
           <Bio />
 
           <GlassCard className="flex items-start gap-3 p-4">
@@ -25,7 +25,7 @@ export function AboutPage() {
           <Education />
           <Experience />
 
-          <GlassCard>
+          <GlassCard className="max-sm:p-4">
             <h3 className="font-display text-lg text-neutral-100 mb-3">
               Tech Stack
             </h3>

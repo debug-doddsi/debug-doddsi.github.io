@@ -2,7 +2,7 @@ import { GlassCard } from "../ui/GlassCard";
 
 export function Education() {
   return (
-    <GlassCard>
+    <GlassCard className="max-sm:p-4">
       <h3 className="font-display text-lg text-neutral-100 mb-3">Education</h3>
       <div className="flex flex-col gap-0.5">
         <div className="flex items-center gap-2">

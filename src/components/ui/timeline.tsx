@@ -203,13 +203,13 @@ const TimelineItem = memo(function TimelineItem({
     <li className="relative">
       {/* Timeline marker with icon */}
       <div
-        className={`absolute left-1 top-5 w-6 h-6 flex items-center justify-center ${markerClassName}`}
+        className={`absolute left-1 top-5 w-6 h-6 max-sm:left-0 max-sm:w-4 flex items-center justify-center ${markerClassName}`}
       >
-        <Icon className="w-5 h-5 text-accent star-pulse" />
+        <Icon className="w-5 h-5 max-sm:w-4 max-sm:h-4 text-accent star-pulse" />
       </div>
 
       {/* Card */}
-      <div className={`ml-14 ${itemClassName}`}>
+      <div className={`ml-14 max-sm:ml-6 ${itemClassName}`}>
         <div className="rounded-2xl border border-[var(--latte)]/70 bg-[var(--card-surface)] backdrop-blur-md shadow-[0_8px_30px_rgba(0,0,0,0.06)] p-4 transition-all duration-200">
           <button
             id={headerId}
@@ -225,7 +225,7 @@ const TimelineItem = memo(function TimelineItem({
                   {item.title}
                 </h3>
                 {(item.type || item.duration) && (
-                  <div className="flex items-center gap-2 font-mono text-[10px] text-neutral-500 uppercase tracking-widest mt-1">
+                  <div className="flex items-center gap-2 max-sm:flex-wrap font-mono text-[10px] text-neutral-500 uppercase tracking-widest mt-1">
                     {item.type && <span>{item.type}</span>}
                     {item.type && item.duration && <span aria-hidden>•</span>}
                     {item.duration && <span>{item.duration}</span>}
@@ -346,7 +346,7 @@ export function ProfessionalTimeline({
     >
       {/* Vertical timeline line */}
       <div
-        className={`absolute left-4 top-0 bottom-0 w-0.5 bg-accent/30 ${lineClassName}`}
+        className={`absolute left-4 max-sm:left-2 top-0 bottom-0 w-0.5 bg-accent/30 ${lineClassName}`}
         aria-hidden
       />
 
