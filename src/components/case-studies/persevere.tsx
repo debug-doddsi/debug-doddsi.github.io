@@ -106,18 +106,18 @@ function DecisionItem({
 }) {
   return (
     <AccordionItem value={`decision-${number}`}>
-      <AccordionTrigger className="items-start py-5 max-sm:py-3 hover:no-underline [&_[data-slot=accordion-trigger-icon]]:mt-1.5">
-        <div className="flex gap-4 text-left max-sm:grid max-sm:min-w-0 max-sm:flex-1 max-sm:grid-cols-[2.75rem_1fr] max-[374px]:grid-cols-[2rem_1fr] max-sm:items-center max-sm:gap-x-3 max-sm:gap-y-3">
+      <AccordionTrigger className="items-start py-5 max-sm:py-3 hover:no-underline [&_[data-slot=accordion-trigger-icon]]:mt-1.5 max-sm:grid max-sm:grid-cols-[2.75rem_1fr_auto] max-sm:items-center max-sm:gap-x-2 max-sm:gap-y-3 max-[374px]:grid-cols-[2rem_1fr_auto] max-sm:[&_[data-slot=accordion-trigger-icon]]:col-start-3 max-sm:[&_[data-slot=accordion-trigger-icon]]:row-start-1 max-sm:[&_[data-slot=accordion-trigger-icon]]:mt-0!">
+        <div className="flex gap-4 text-left max-sm:contents">
           <span
             className={`font-pixie text-6xl sm:text-7xl leading-none text-accent shrink-0 text-center max-sm:text-5xl max-sm:w-full! max-sm:text-left max-[374px]:text-4xl ${NUMBER_COLUMN_WIDTH}`}
           >
             {String(number).padStart(2, "0")}
           </span>
           <div className="flex flex-col gap-1.5 pt-0.5 max-sm:contents">
-            <h3 className="font-display text-xl sm:text-2xl text-neutral-100 max-sm:text-lg max-sm:leading-snug max-[374px]:text-base">
+            <h3 className="font-display text-xl sm:text-2xl text-neutral-100 max-sm:text-base max-sm:leading-snug">
               {title}
             </h3>
-            <p className="font-body text-sm font-normal leading-relaxed text-neutral-400 max-sm:col-span-2 max-sm:hidden max-sm:group-aria-expanded/accordion-trigger:block">
+            <p className="font-body text-sm font-normal leading-relaxed text-neutral-400 max-sm:col-span-3 max-sm:hidden max-sm:group-aria-expanded/accordion-trigger:block">
               {summary}
             </p>
           </div>
