@@ -1035,31 +1035,17 @@ header {
 }
 
 /* ─── Contact notes on mobile ─────────────────────────────────
-   Squarish notes, staggered down the free space. The size follows whichever
-   of width or screen height is tighter, so all three stay in view. Screens
-   too short for this keep the compact rows set in ContactPage.tsx. */
-@media (max-width: 639px) and (min-height: 661px) {
+   Small square, icon-only notes, staggered down the free space. They and the
+   space between them shrink on shorter screens so all three stay in view. */
+@media (max-width: 639px) {
   .contact-notes {
-    --note: min((100vw - 96px) * 0.49, (100dvh - 410px) / 2, 160px);
-    --note-space: 24px; /* between the two left-hand notes */
-    gap: 0;
+    --note: clamp(64px, (100dvh - 430px) / 3, 96px);
+    gap: clamp(4px, (100dvh - 540px) / 6, 24px);
+    padding-inline: 12px;
   }
   .contact-notes .sticky-note {
     width: var(--note);
     height: var(--note);
-    justify-content: center;
-    gap: 4px;
-    padding: 6px;
-  }
-  .contact-notes .sticky-note ~ .sticky-note {
-    margin-top: calc((var(--note-space) - var(--note)) / 2);
-  }
-  .contact-notes .contact-note-head {
-    flex-direction: column;
-    gap: 4px;
-  }
-  .contact-notes .contact-note-value {
-    font-size: 13.5px;
   }
 }
 

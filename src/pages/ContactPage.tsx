@@ -42,25 +42,22 @@ export function ContactPage() {
       icon={<Send size={28} />}
       maxWidthClassName="max-w-3xl"
     >
-      <div className="contact-notes -mt-4 flex flex-col gap-3 pt-2 [@media(max-width:639px)_and_(max-height:600px)]:-mt-10 [@media(max-width:639px)_and_(max-height:600px)]:gap-2 sm:mt-0 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-8 sm:py-6">
+      <div className="contact-notes -mt-4 flex flex-col pt-2 sm:mt-0 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-8 sm:py-6 [@media(max-width:639px)_and_(max-height:600px)]:-mt-8">
         {CONTACT_NOTES.map(({ icon: Icon, heading, value, href, rotate }) => (
           <a
             key={heading}
             href={href}
             target={href.startsWith("http") ? "_blank" : undefined}
             rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
-            className="sticky-note flex w-44 flex-col items-center gap-0.5 bg-[var(--card-surface)] px-2 py-1.5 text-center [@media(max-width:639px)_and_(max-height:600px)]:py-1 max-sm:odd:self-start max-sm:even:self-end sm:w-56 sm:gap-2 sm:px-6 sm:py-8 transition-transform duration-300 hover:!rotate-0"
+            // Mobile shows the icon alone, so the link needs a spoken name.
+            aria-label={`${heading}: ${value}`}
+            className="sticky-note flex flex-col items-center justify-center gap-2 bg-[var(--card-surface)] text-center transition-transform duration-300 hover:!rotate-0 max-sm:odd:self-start max-sm:even:self-end sm:w-56 sm:px-6 sm:py-8"
             style={{ transform: `rotate(${rotate}deg)` }}
           >
             <div className="sticky-tape" />
-            {/* Icon sits beside the heading on short mobile screens (see index.css). */}
-            <div className="contact-note-head flex items-center gap-2 sm:flex-col">
-              <Icon size={20} className="size-4 text-accent sm:size-5" />
-              <p className="scrapbook-title max-sm:!mb-0 max-sm:!text-[22px] sm:text-xl">
-                {heading}
-              </p>
-            </div>
-            <p className="contact-note-value handwritten text-sm text-[var(--matcha-dark)] break-all sm:text-base">
+            <Icon className="size-[20px] text-accent max-sm:size-8" />
+            <p className="scrapbook-title text-xl max-sm:hidden">{heading}</p>
+            <p className="handwritten break-all text-base text-[var(--matcha-dark)] max-sm:hidden">
               {value}
             </p>
           </a>
