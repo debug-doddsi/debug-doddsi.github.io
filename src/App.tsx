@@ -101,7 +101,13 @@ export default function App() {
           className="folder-frame page-enter page-grain relative flex h-full flex-col overflow-hidden rounded-b-[28px] sm:rounded-tr-[28px]"
         >
           {/* The frame stays put; this is the only thing that scrolls. */}
-          <div className="relative flex-1 overflow-y-auto overscroll-contain px-6 py-10 sm:px-14 sm:py-16">
+          <div
+            className={`relative flex-1 overflow-y-auto overscroll-contain px-6 py-10 sm:px-14 sm:py-16 ${
+              activeTab === "contact"
+                ? "max-sm:pb-3 max-sm:pt-5 [@media(max-width:639px)_and_(max-height:600px)]:pt-2"
+                : ""
+            }`}
+          >
             {renderTab(activeTab)}
           </div>
           {/* Fades scrolled content out before it reaches the tab seam at
