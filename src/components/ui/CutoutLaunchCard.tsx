@@ -44,7 +44,7 @@ export function CutoutLaunchCard({
   const stagger = useCutoutContentStaggerVariants();
 
   return (
-    <CutoutCard className="group/cutout relative flex w-64 flex-col overflow-hidden rounded-[22px] border border-[var(--latte)]/70 bg-[var(--card-surface)] backdrop-blur-md shadow-[0_8px_30px_rgba(0,0,0,0.06)] hover:shadow-[0_14px_40px_rgba(0,0,0,0.08)] transition-shadow duration-300">
+    <CutoutCard className="group/cutout relative flex w-full max-w-64 flex-col overflow-hidden rounded-[22px] border border-[var(--latte)]/70 bg-[var(--card-surface)] backdrop-blur-md shadow-[0_8px_30px_rgba(0,0,0,0.06)] hover:shadow-[0_14px_40px_rgba(0,0,0,0.08)] transition-shadow duration-300">
       <button
         type="button"
         onClick={onLaunch}

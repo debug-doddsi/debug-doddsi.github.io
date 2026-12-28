@@ -94,9 +94,8 @@ function Sparkle({
 }
 
 interface PageShellProps {
-  title: ReactNode;
+  title: string;
   subtitle?: string;
-  subtitleMobileOnly?: boolean;
   icon?: ReactNode;
   children?: ReactNode;
   /** Opt-in decorative sparkles around the title. On by default. */
@@ -111,7 +110,6 @@ interface PageShellProps {
 export function PageShell({
   title,
   subtitle,
-  subtitleMobileOnly = false,
   children,
   sparkles = true,
   centreTitle = false,
@@ -142,11 +140,7 @@ export function PageShell({
             ))}
         </div>
         {subtitle && (
-          <p
-            className={`mt-5 font-mono text-neutral-500 text-sm leading-relaxed ${
-              subtitleMobileOnly ? "sm:hidden" : ""
-            }`}
-          >
+          <p className="mt-5 font-mono text-neutral-500 text-sm leading-relaxed">
             {subtitle}
           </p>
         )}

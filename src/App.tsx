@@ -4,7 +4,7 @@ import type { TabId } from "./types";
 import { HomePage } from "./pages/HomePage";
 import { AboutPage } from "./pages/AboutPage";
 import { ProjectsPage } from "./pages/ProjectsPage";
-import { ContactPage } from "./pages/ContactPage";
+import { ContactPage, type NoteBoard } from "./pages/ContactPage";
 import { KitchenPage } from "./pages/KitchenPage";
 import { SourdoughCaseStudyPage } from "./pages/SourdoughCaseStudyPage";
 import { DnDPage } from "./pages/DnDPage";
@@ -15,6 +15,11 @@ import { TAB_GROUP, TAB_THEME } from "./lib/tabTheme";
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<TabId>(getTabFromLocation);
+
+  const [noteBoard, setNoteBoard] = useState<NoteBoard>({
+    positions: {},
+    topNote: null,
+  });
 
   // Clean the address bar back to the tab's pretty path on mount - covers
   // both the redirect stubs' `/?tab=x` round trip and any stale query string.
@@ -54,7 +59,7 @@ export default function App() {
       case "persevere":
         return <PersevereCaseStudyPage onBack={() => navigate("projects")} />;
       case "contact":
-        return <ContactPage />;
+        return <ContactPage board={noteBoard} onBoardChange={setNoteBoard} />;
       case "kitchen":
         return <KitchenPage onBack={() => navigate("projects")} />;
       case "kitchen-case-study":

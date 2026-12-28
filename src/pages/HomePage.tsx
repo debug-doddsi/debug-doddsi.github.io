@@ -2,24 +2,11 @@ import { PageShell } from "../components/layout/PageShell";
 
 export function HomePage() {
   return (
-    <PageShell
-      centreTitle
-      title={
-        <>
-          <span className="sm:hidden">Hello</span>
-          <span className="hidden sm:inline">Hello, I'm Iona</span>
-        </>
-      }
-    >
+    <PageShell centreTitle title="Hello">
       <div className="space-y-1">
         <p className="font-mono text-sm text-neutral-500 leading-relaxed">
-          <span className="sm:hidden">
-            Welcome to my website. I'm Iona, a Software Engineer & UX Designer
-            from Edinburgh.
-          </span>
-          <span className="hidden sm:inline">
-            I'm a Software Engineer & UX Designer.
-          </span>
+          Welcome to my website. I'm Iona, a Software Engineer & UX Designer
+          from Edinburgh.
         </p>
         <p className="font-mono text-sm text-neutral-500 leading-relaxed">
           I build websites people love, and apps engineers actually want to use.

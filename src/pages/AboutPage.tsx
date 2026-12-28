@@ -1,6 +1,6 @@
 import { PageShell } from "../components/layout/PageShell";
 import { GlassCard } from "../components/ui/GlassCard";
-import { Bio } from "../components/about/Bio";
+import { JourneyScroll } from "../components/about/JourneyScroll";
 import { Education } from "../components/about/Education";
 import { Experience } from "../components/about/Experience";
 import { TechLoop } from "../components/about/TechLoop";
@@ -13,10 +13,9 @@ export function AboutPage() {
         title="About"
         centreTitle
         subtitle="Who I am, what I do, where I've been and what I've learned along the way."
-        subtitleMobileOnly
       >
         <div className="space-y-8 max-sm:space-y-4">
-          <Bio />
+          <JourneyScroll />
 
           <Education />
 
