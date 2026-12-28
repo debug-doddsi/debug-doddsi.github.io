@@ -62,17 +62,7 @@ export function PagedReveal({ items, contentClassName }: PagedRevealProps) {
         </>
       )}
 
-      <div
-        key={index}
-        className={cn(
-          "order-1 w-full shrink-0 max-sm:order-3 lg:order-2 lg:w-56 lg:self-center",
-          contentClassName,
-        )}
-      >
-        {item.content ?? null}
-      </div>
-
-      <div className="relative order-2 flex w-full flex-col px-0 lg:order-1 lg:max-w-2xl lg:px-4">
+      <div className="relative flex w-full flex-col px-0 lg:max-w-2xl lg:px-4">
         <AnimatePresence mode="wait">
           <motion.div
             key={index}
@@ -109,6 +99,16 @@ export function PagedReveal({ items, contentClassName }: PagedRevealProps) {
             </p>
           </motion.div>
         </AnimatePresence>
+      </div>
+
+      <div
+        key={index}
+        className={cn(
+          "w-full shrink-0 lg:w-56 lg:self-center",
+          contentClassName,
+        )}
+      >
+        {item.content ?? null}
       </div>
     </div>
   );
