@@ -70,7 +70,7 @@ export function ContactPage() {
     >
       <div
         ref={listRef}
-        className="contact-notes -mt-4 flex flex-col pt-2 sm:mt-0 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-8 sm:py-6 [@media(max-width:639px)_and_(max-height:600px)]:-mt-8"
+        className="contact-notes -mt-4 flex flex-col pt-2 sm:mt-0 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-8 sm:py-6 [@media(max-width:639px)_and_(max-height:600px)]:-mt-9"
       >
         {CONTACT_NOTES.map(({ icon: Icon, heading, value, href, rotate }) => (
           <motion.a

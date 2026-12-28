@@ -1039,8 +1039,8 @@ header {
    space between them shrink on shorter screens so all three stay in view. */
 @media (max-width: 639px) {
   .contact-notes {
-    --note: clamp(64px, (100dvh - 430px) / 3, 96px);
-    gap: clamp(4px, (100dvh - 540px) / 6, 24px);
+    --note: clamp(54px, (100dvh - 455px) / 3, 96px);
+    gap: clamp(4px, (100dvh - 565px) / 6, 24px);
     padding-inline: 12px;
   }
   .contact-notes .sticky-note {
