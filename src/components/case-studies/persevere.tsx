@@ -107,9 +107,9 @@ function DecisionItem({
   return (
     <AccordionItem value={`decision-${number}`}>
       <AccordionTrigger className="items-start py-5 hover:no-underline [&_[data-slot=accordion-trigger-icon]]:mt-1.5">
-        <div className="flex gap-4 text-left">
+        <div className="flex gap-4 text-left max-sm:flex-col max-sm:gap-1">
           <span
-            className={`font-pixie text-6xl sm:text-7xl leading-none text-accent shrink-0 text-center ${NUMBER_COLUMN_WIDTH}`}
+            className={`font-pixie text-6xl sm:text-7xl leading-none text-accent shrink-0 text-center max-sm:text-5xl max-sm:w-fit! ${NUMBER_COLUMN_WIDTH}`}
           >
             {String(number).padStart(2, "0")}
           </span>
@@ -126,7 +126,7 @@ function DecisionItem({
       <AccordionContent>
         <div className="flex gap-4">
           <span
-            className={`shrink-0 ${NUMBER_COLUMN_WIDTH}`}
+            className={`shrink-0 max-sm:hidden ${NUMBER_COLUMN_WIDTH}`}
             aria-hidden="true"
           />
           <div className="flex-1 min-w-0">{children}</div>
@@ -152,7 +152,7 @@ function PaletteCircleRow({
           className="flex flex-1 items-center justify-center min-w-0"
         >
           <div
-            className="h-10 w-10 rounded-full ring-1 ring-black/10 transition-transform duration-200 ease-out hover:scale-125"
+            className="h-10 w-10 max-sm:h-auto max-sm:w-full max-sm:max-w-7 max-sm:aspect-square max-sm:mx-0.5 rounded-full ring-1 ring-black/10 transition-transform duration-200 ease-out hover:scale-125"
             style={{ backgroundColor: swatch.hex }}
           />
         </div>
@@ -317,7 +317,7 @@ export default function PersevereCaseStudy() {
             >
               <div className="flex flex-col gap-4">
                 {/* Issue */}
-                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 flex flex-col gap-4">
+                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 max-sm:p-4 flex flex-col gap-4">
                   <p className="font-mono text-sm text-accent uppercase tracking-widest">
                     Issue
                   </p>
@@ -332,7 +332,7 @@ export default function PersevereCaseStudy() {
                 </div>
 
                 {/* Solution */}
-                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 flex flex-col gap-4">
+                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 max-sm:p-4 flex flex-col gap-4">
                   <p className="font-mono text-sm text-accent uppercase tracking-widest">
                     Solution
                   </p>
@@ -349,7 +349,7 @@ export default function PersevereCaseStudy() {
                 </div>
 
                 {/* Impact */}
-                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 flex flex-col gap-4">
+                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 max-sm:p-4 flex flex-col gap-4">
                   <p className="font-mono text-sm text-accent uppercase tracking-widest">
                     Impact
                   </p>
@@ -370,7 +370,7 @@ export default function PersevereCaseStudy() {
               summary="Removed the developer bottleneck from routine content updates by integrating a CMS with secure GitHub authentication. The result is a self-serve publishing flow for the founders that still runs through automated review before anything goes live."
             >
               <div className="flex flex-col gap-4">
-                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 flex flex-col gap-4">
+                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 max-sm:p-4 flex flex-col gap-4">
                   <p className="font-mono text-sm text-accent uppercase tracking-widest">
                     Issue
                   </p>
@@ -385,7 +385,7 @@ export default function PersevereCaseStudy() {
                   </p>
                 </div>
 
-                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 flex flex-col gap-4">
+                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 max-sm:p-4 flex flex-col gap-4">
                   <p className="font-mono text-sm text-accent uppercase tracking-widest">
                     Solution
                   </p>
@@ -405,7 +405,7 @@ export default function PersevereCaseStudy() {
                   </p>
                 </div>
 
-                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 flex flex-col gap-4">
+                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 max-sm:p-4 flex flex-col gap-4">
                   <p className="font-mono text-sm text-accent uppercase tracking-widest">
                     Impact
                   </p>
@@ -425,7 +425,7 @@ export default function PersevereCaseStudy() {
               summary="Connected the contact form to a real email pipeline that runs safely behind the scenes, with genuine bot protection that never gets in a visitor's way."
             >
               <div className="flex flex-col gap-4">
-                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 flex flex-col gap-4">
+                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 max-sm:p-4 flex flex-col gap-4">
                   <p className="font-mono text-sm text-accent uppercase tracking-widest">
                     Issue
                   </p>
@@ -438,7 +438,7 @@ export default function PersevereCaseStudy() {
                   </p>
                 </div>
 
-                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 flex flex-col gap-4">
+                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 max-sm:p-4 flex flex-col gap-4">
                   <p className="font-mono text-sm text-accent uppercase tracking-widest">
                     Solution
                   </p>
@@ -460,7 +460,7 @@ export default function PersevereCaseStudy() {
                   </p>
                 </div>
 
-                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 flex flex-col gap-4">
+                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 max-sm:p-4 flex flex-col gap-4">
                   <p className="font-mono text-sm text-accent uppercase tracking-widest">
                     Impact
                   </p>
@@ -482,7 +482,7 @@ export default function PersevereCaseStudy() {
               summary="Researched independent type foundries for something with more character than a mainstream library, shortlisted three options, and landed on a pairing that now runs across the entire brand."
             >
               <div className="flex flex-col gap-4">
-                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 flex flex-col gap-4">
+                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 max-sm:p-4 flex flex-col gap-4">
                   <p className="font-mono text-sm text-accent uppercase tracking-widest">
                     Issue
                   </p>
@@ -497,7 +497,7 @@ export default function PersevereCaseStudy() {
                   </p>
                 </div>
 
-                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 flex flex-col gap-4">
+                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 max-sm:p-4 flex flex-col gap-4">
                   <p className="font-mono text-sm text-accent uppercase tracking-widest">
                     Solution
                   </p>
@@ -518,7 +518,7 @@ export default function PersevereCaseStudy() {
                   <FontSpecimenRow specimens={fontSpecimens} />
                 </div>
 
-                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 flex flex-col gap-4">
+                <div className="rounded-2xl border border-accent/20 bg-black/[0.03] p-6 max-sm:p-4 flex flex-col gap-4">
                   <p className="font-mono text-sm text-accent uppercase tracking-widest">
                     Impact
                   </p>

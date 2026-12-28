@@ -126,7 +126,12 @@ export function PageShell({
             centreTitle ? "max-sm:mx-auto max-sm:block max-sm:w-fit" : ""
           }`}
         >
-          <h1 className="font-pixie text-8xl text-neutral-100 tracking-tight">
+          <h1
+            className={`font-pixie text-8xl text-neutral-100 tracking-tight ${
+              // Long case-study titles would clip on very narrow phones.
+              centreTitle ? "" : "max-[374px]:text-6xl"
+            }`}
+          >
             {title}
           </h1>
           {sparkles &&
