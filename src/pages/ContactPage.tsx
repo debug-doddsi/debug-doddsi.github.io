@@ -41,7 +41,7 @@ export function ContactPage() {
       icon={<Send size={28} />}
       maxWidthClassName="max-w-3xl"
     >
-      <div className="-mt-4 flex flex-col gap-3 pt-2 [@media(max-width:639px)_and_(max-height:600px)]:-mt-10 [@media(max-width:639px)_and_(max-height:600px)]:gap-2 sm:mt-0 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-8 sm:py-6">
+      <div className="contact-notes -mt-4 flex flex-col gap-3 pt-2 [@media(max-width:639px)_and_(max-height:600px)]:-mt-10 [@media(max-width:639px)_and_(max-height:600px)]:gap-2 sm:mt-0 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-8 sm:py-6">
         {CONTACT_NOTES.map(({ icon: Icon, heading, value, href, rotate }) => (
           <a
             key={heading}
@@ -52,14 +52,14 @@ export function ContactPage() {
             style={{ transform: `rotate(${rotate}deg)` }}
           >
             <div className="sticky-tape" />
-            {/* Icon sits beside the heading on mobile to keep notes short. */}
-            <div className="flex items-center gap-2 sm:flex-col">
+            {/* Icon sits beside the heading on short mobile screens (see index.css). */}
+            <div className="contact-note-head flex items-center gap-2 sm:flex-col">
               <Icon size={20} className="size-4 text-accent sm:size-5" />
               <p className="scrapbook-title max-sm:!mb-0 max-sm:!text-[22px] sm:text-xl">
                 {heading}
               </p>
             </div>
-            <p className="handwritten text-sm text-[var(--matcha-dark)] break-all sm:text-base">
+            <p className="contact-note-value handwritten text-sm text-[var(--matcha-dark)] break-all sm:text-base">
               {value}
             </p>
           </a>

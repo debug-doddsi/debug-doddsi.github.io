@@ -1034,6 +1034,35 @@ header {
   pointer-events: none;
 }
 
+/* ─── Contact notes on mobile ─────────────────────────────────
+   Squarish notes, staggered down the free space. The size follows whichever
+   of width or screen height is tighter, so all three stay in view. Screens
+   too short for this keep the compact rows set in ContactPage.tsx. */
+@media (max-width: 639px) and (min-height: 661px) {
+  .contact-notes {
+    --note: min((100vw - 96px) * 0.49, (100dvh - 410px) / 2, 160px);
+    --note-space: 24px; /* between the two left-hand notes */
+    gap: 0;
+  }
+  .contact-notes .sticky-note {
+    width: var(--note);
+    height: var(--note);
+    justify-content: center;
+    gap: 4px;
+    padding: 6px;
+  }
+  .contact-notes .sticky-note ~ .sticky-note {
+    margin-top: calc((var(--note-space) - var(--note)) / 2);
+  }
+  .contact-notes .contact-note-head {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .contact-notes .contact-note-value {
+    font-size: 13.5px;
+  }
+}
+
 /* ─── Sourdough Tracker - Bread Slice Shape ──────────────────────────────── */
 
 .bread-crust {
