@@ -3,6 +3,7 @@ import { PageShell } from "../components/layout/PageShell";
 export function HomePage() {
   return (
     <PageShell
+      centreTitle
       title={
         <>
           <span className="sm:hidden">Hello</span>

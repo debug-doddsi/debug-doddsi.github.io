@@ -80,6 +80,7 @@ export function ProjectsPage({ onNavigate }: ProjectsPageProps) {
 
   return (
     <PageShell
+      centreTitle
       title="Projects"
       subtitle="Case studies, side projects, and stuff I've made for my friends and I"
       icon={<LayoutGrid size={28} />}

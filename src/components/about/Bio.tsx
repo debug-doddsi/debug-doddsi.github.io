@@ -4,7 +4,8 @@ import { JourneyScroll } from "./JourneyScroll";
 export function Bio() {
   return (
     <div className="space-y-6">
-      <GlassCard>
+      {/* Placeholder: hidden on mobile, where it also gives up its spacing. */}
+      <GlassCard className="max-sm:hidden max-sm:[&+*]:mt-0">
         <h2 className="font-display text-lg text-neutral-100 mb-4">
           TODO: Section Title
         </h2>

@@ -100,6 +100,8 @@ interface PageShellProps {
   children?: ReactNode;
   /** Opt-in decorative sparkles around the title. On by default. */
   sparkles?: boolean;
+  /** Centre the title on mobile. For the one-word titles of the top tabs. */
+  centreTitle?: boolean;
   /** Override the default `max-w-2xl` container width, e.g. for pages
    *  that need room for a wider grid of cards. */
   maxWidthClassName?: string;
@@ -110,6 +112,7 @@ export function PageShell({
   subtitle,
   children,
   sparkles = true,
+  centreTitle = false,
   maxWidthClassName = "max-w-2xl",
 }: PageShellProps) {
   return (
@@ -118,7 +121,11 @@ export function PageShell({
           page, even when `maxWidthClassName` widens the content below it
           for a bigger grid. */}
       <div className="mx-auto max-w-2xl mb-10">
-        <div className="relative inline-block">
+        <div
+          className={`relative inline-block ${
+            centreTitle ? "max-sm:mx-auto max-sm:block max-sm:w-fit" : ""
+          }`}
+        >
           <h1 className="font-pixie text-8xl text-neutral-100 tracking-tight">
             {title}
           </h1>

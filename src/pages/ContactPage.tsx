@@ -36,6 +36,7 @@ const CONTACT_NOTES: ContactNote[] = [
 export function ContactPage() {
   return (
     <PageShell
+      centreTitle
       title="Contact"
       subtitle="Want to work together, or just say hello? Find me here."
       icon={<Send size={28} />}

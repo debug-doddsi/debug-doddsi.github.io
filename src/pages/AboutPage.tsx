@@ -9,7 +9,7 @@ import { Heart } from "lucide-react";
 export function AboutPage() {
   return (
     <div className="relative">
-      <PageShell title="About">
+      <PageShell title="About" centreTitle>
         <div className="space-y-8">
           <Bio />
 
